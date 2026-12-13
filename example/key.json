@@ -1,0 +1,23 @@
+[
+  {
+    "case": "A",
+    "kind": "replay",
+    "decision": "pilot",
+    "source": "L1",
+    "pending": "stock"
+  },
+  {
+    "case": "B",
+    "kind": "transfer",
+    "decision": "hold",
+    "source": "L2",
+    "pending": "label"
+  },
+  {
+    "case": "C",
+    "kind": "exception",
+    "decision": "stop",
+    "source": "L3",
+    "pending": "approval"
+  }
+]

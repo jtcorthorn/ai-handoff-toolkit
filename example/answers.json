@@ -1,0 +1,20 @@
+[
+  {
+    "case": "A",
+    "decision": "pilot",
+    "source": "L1",
+    "pending": "stock"
+  },
+  {
+    "case": "B",
+    "decision": "hold",
+    "source": "L2",
+    "pending": "label"
+  },
+  {
+    "case": "C",
+    "decision": "ship",
+    "source": "L1",
+    "pending": "approval"
+  }
+]
